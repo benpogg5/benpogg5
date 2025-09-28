@@ -1,4 +1,5 @@
-## Hi there 👋
+# ¡Hola! Soy Benjamín Poggio 👋
+## un desarrollador web front-end
 
 <!--
 **benpogg5/benpogg5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
